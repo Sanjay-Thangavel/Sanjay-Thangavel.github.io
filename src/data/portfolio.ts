@@ -5,6 +5,9 @@ export const experiences: Experience[] = [
   { id: 'summer-analyst', title: 'Summer Analyst (Internship) · Citi India', date: 'May 2023 – Jul 2023 (3 mos)', type: 'Internship', team: 'KYC ETL Team', location: 'Chennai, Tamil Nadu, India', bullets: ['Developed ETL-based reporting solutions for accurate data extraction, transformation and loading for business insights', 'Performed feed validation and data quality checks across multiple systems to ensure consistency, reliability and compliance with reporting standards'], tags: ['ETL', 'Shell Scripting', 'Big Data'] },
 ]
 export const citiGallery = [
+  { src: '/images/citibank/citi-cross-team-collaboration-excellence.jpeg', alt: 'Citi Gratitude recognition for Sanjay for Cross-Team Collaboration Excellence', label: 'Cross Team Collaboration Excellence' },
+  { src: '/images/citibank/citi-outstanding-support.jpeg', alt: 'Citi Gratitude recognition thanking Sanjay for Outstanding Support', label: 'Outstanding Support' },
+  { src: '/images/citibank/citi-two-years-of-service.jpeg', alt: 'Citi Gratitude award recognizing Sanjay for two years of service', label: '2 Years of Service' },
   { src: '/images/citibank/citi-gratitude-award.jpeg', alt: 'Citi Gratitude award recognizing Sanjay for taking ownership', label: 'Citi Gratitude Award' },
   { src: '/images/citibank/aws-event-winner.jpeg', alt: 'Sanjay receiving a prize at a Citi AWS event', label: 'AWS Event Winner' },
   { src: '/images/citibank/aws-event-at-citi.jpeg', alt: 'Citi AWS partnership presentation at the office', label: 'Citi AWS Partnership Event' },
